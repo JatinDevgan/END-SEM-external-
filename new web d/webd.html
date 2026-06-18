@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Find Biggest Number</title>
+
+    
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Find the Biggest Number</h2>
+
+        <input type="number" id="num1" placeholder="Enter Number 1"><br>
+        <input type="number" id="num2" placeholder="Enter Number 2"><br>
+        <input type="number" id="num3" placeholder="Enter Number 3"><br>
+        <input type="number" id="num4" placeholder="Enter Number 4"><br>
+        <input type="number" id="num5" placeholder="Enter Number 5"><br>
+
+        <button onclick="findBiggest()">Find Biggest</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <script>
+        function findBiggest() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            let c = Number(document.getElementById("num3").value);
+            let d = Number(document.getElementById("num4").value);
+            let e = Number(document.getElementById("num5").value);
+
+            let biggest;
+
+            if (a >= b && a >= c && a >= d && a >= e) {
+                biggest = a;
+            } else if (b >= a && b >= c && b >= d && b >= e) {
+                biggest = b;
+            } else if (c >= a && c >= b && c >= d && c >= e) {
+                biggest = c;
+            } else if (d >= a && d >= b && d >= c && d >= e) {
+                biggest = d;
+            } else {
+                biggest = e;
+            }
+
+            document.getElementById("result").innerHTML =
+                "Biggest Number = " + biggest;
+        }
+    </script>
+
+</body>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            background-color: white;
+            width: 300px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px lightgray;
+        }
+
+        h2 {
+            color:brown;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+        }
+
+        
+        #result {
+            color: green;
+            margin-top: 15px;
+        }
+    </style>
+</html>
